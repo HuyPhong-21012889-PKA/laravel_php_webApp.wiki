@@ -99,4 +99,22 @@ Học tập: Để sử dụng ORM hiệu quả, lập trình viên cần phải
 
 Kiểm soát: ORM có thể làm mất đi một phần sự kiểm soát chi tiết của lập trình viên đối với các truy vấn cơ sở dữ liệu.
 ### Code
+php artisan key:generate
+php artisan migrate
+php artisan db:seed
 ### Nhận xét
+PS E:\laravel-php\inventoryManagement> php artisan key:generate
+
+   INFO  Application key set successfully.
+
+PS E:\laravel-php\inventoryManagement> php artisan migrate
+
+   INFO  Running migrations.
+
+  2025_09_15_010735_create_inventory_table ............................................................................................. 5.26ms DONE
+  2025_09_15_014009_create_product_table ............................................................................................... 4.08ms DONE
+  2025_09_15_014021_create_supplier_table .............................................................................................. 2.67ms DONE
+
+php artisan db:seed
+
+   INFO  Seeding database.
