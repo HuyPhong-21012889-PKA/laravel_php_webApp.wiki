@@ -40,8 +40,9 @@ hasMany	Một bản ghi liên kết với nhiều bản ghi khác.
 belongsTo	Ngược lại của hasOne/hasMany.
 belongsToMany	Quan hệ nhiều-nhiều với bảng trung gian.
 ### Code
-php artisan make:model Book
+php artisan make:model Inventory
 ### Nhận xét
+<img width="649" height="803" alt="Screenshot (1339)" src="https://github.com/user-attachments/assets/defc93b5-e297-415f-81f7-96973cf8aaa7" />
 
 ## User story 8
 ### Migration
@@ -62,3 +63,39 @@ Kiểm soát phiên bản: Migration giúp bạn theo dõi lịch sử thay đ�
 Triển khai dễ dàng: Khi triển khai ứng dụng lên server, bạn chỉ cần chạy lệnh php artisan migrate để cập nhật cơ sở dữ liệu, thay vì phải thực hiện các thao tác thủ công phức tạp.
 
 Bảo trì hiệu quả: Dễ dàng hoàn tác các thay đổi nếu có lỗi xảy ra bằng cách sử dụng migrate:rollback.
+### Code
+php artisan make:migration create_inventory_table
+### Nhận xét
+<img width="799" height="767" alt="Screenshot (1340)" src="https://github.com/user-attachments/assets/4cbdad68-8d86-4e42-be3e-27d52b435cee" />
+## User story 9
+### ORM
+ORM là viết tắt của Object-Relational Mapping, một kỹ thuật lập trình cho phép bạn tương tác với cơ sở dữ liệu bằng cách sử dụng các đối tượng (objects) và phương thức của ngôn ngữ lập trình, thay vì phải viết các câu lệnh SQL truyền thống.
+
+Cách hoạt động của ORM
+Về cơ bản, ORM tạo ra một lớp (layer) trừu tượng giữa ứng dụng của bạn và cơ sở dữ liệu. Nó ánh xạ các bảng trong cơ sở dữ liệu thành các lớp (classes) và các hàng (rows) thành các đối tượng (objects).
+
+Bảng → Lớp (Class/Model): Ví dụ, bảng users trong cơ sở dữ liệu sẽ được ánh xạ thành một lớp User.
+
+Cột → Thuộc tính (Property): Các cột như name, email sẽ trở thành các thuộc tính của lớp User.
+
+Hàng → Đối tượng (Object): Mỗi hàng trong bảng users sẽ trở thành một đối tượng cụ thể của lớp User.
+
+Thay vì viết câu lệnh SQL như SELECT * FROM users WHERE id = 1, bạn sẽ sử dụng cú pháp của ORM, ví dụ như User::find(1) trong Laravel Eloquent, để thực hiện cùng một thao tác.
+
+Ưu điểm của ORM
+Tăng tốc độ phát triển: Lập trình viên không cần phải viết SQL thủ công, giúp giảm thời gian và công sức.
+
+Dễ bảo trì: Mã nguồn sử dụng ORM dễ đọc, dễ hiểu và dễ bảo trì hơn so với việc nhúng các câu lệnh SQL vào code.
+
+Độc lập với hệ quản trị CSDL: Hầu hết các ORM đều hỗ trợ nhiều loại cơ sở dữ liệu (MySQL, PostgreSQL, SQL Server). Bạn có thể dễ dàng chuyển đổi CSDL mà không cần thay đổi code.
+
+Giảm thiểu lỗi bảo mật: ORM thường tích hợp sẵn các biện pháp chống lại SQL Injection, một trong những lỗ hổng bảo mật phổ biến nhất.
+
+Nhược điểm của ORM
+Hiệu suất: Trong một số trường hợp phức tạp, ORM có thể tạo ra các câu lệnh SQL không tối ưu, gây ảnh hưởng đến hiệu suất.
+
+Học tập: Để sử dụng ORM hiệu quả, lập trình viên cần phải học cách sử dụng các phương thức và cú pháp của nó, đôi khi phức tạp hơn so với việc viết SQL đơn giản.
+
+Kiểm soát: ORM có thể làm mất đi một phần sự kiểm soát chi tiết của lập trình viên đối với các truy vấn cơ sở dữ liệu.
+### Code
+### Nhận xét
