@@ -42,3 +42,23 @@ belongsToMany	Quan hệ nhiều-nhiều với bảng trung gian.
 ### Code
 php artisan make:model Book
 ### Nhận xét
+
+## User story 8
+### Migration
+Migration trong Laravel là một hệ thống quản lý phiên bản cơ sở dữ liệu (database version control). Thay vì phải tự chỉnh sửa thủ công cấu trúc cơ sở dữ liệu trên từng máy tính của thành viên trong nhóm, migration cho phép bạn định nghĩa các thay đổi về cấu trúc cơ sở dữ liệu bằng code PHP. Điều này giúp đồng bộ hóa cấu trúc cơ sở dữ liệu trong quá trình phát triển dự án và triển khai (deployment).
+
+Các thành phần chính của Migration
+File Migration: Mỗi migration là một file PHP riêng biệt, được tạo ra bằng lệnh php artisan make:migration. Tên file thường bao gồm một timestamp và tên migration, ví dụ: 2025_09_15_084214_create_users_table.php.
+
+Method up(): Phương thức này chứa logic để tạo ra hoặc sửa đổi cấu trúc bảng cơ sở dữ liệu. Nó được chạy khi bạn thực thi lệnh php artisan migrate. Ví dụ: tạo một bảng mới, thêm một cột mới, hoặc thay đổi kiểu dữ liệu của một cột.
+
+Method down(): Phương thức này chứa logic để hoàn tác (revert) các thay đổi đã thực hiện trong phương thức up(). Nó được chạy khi bạn sử dụng lệnh php artisan migrate:rollback. Ví dụ: xóa một bảng, hoặc xóa một cột.
+
+Tại sao lại sử dụng Migration?
+Kiểm soát phiên bản: Migration giúp bạn theo dõi lịch sử thay đổi của cơ sở dữ liệu giống như cách bạn theo dõi code bằng Git. .
+
+Đồng bộ hóa nhóm: Tất cả các thành viên trong nhóm phát triển đều có thể chạy các migration để có cùng một cấu trúc cơ sở dữ liệu, loại bỏ sự khác biệt giữa các môi trường phát triển.
+
+Triển khai dễ dàng: Khi triển khai ứng dụng lên server, bạn chỉ cần chạy lệnh php artisan migrate để cập nhật cơ sở dữ liệu, thay vì phải thực hiện các thao tác thủ công phức tạp.
+
+Bảo trì hiệu quả: Dễ dàng hoàn tác các thay đổi nếu có lỗi xảy ra bằng cách sử dụng migrate:rollback.
