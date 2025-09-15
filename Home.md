@@ -67,6 +67,7 @@ Bảo trì hiệu quả: Dễ dàng hoàn tác các thay đổi nếu có lỗi 
 php artisan make:migration create_inventory_table
 ### Nhận xét
 <img width="799" height="767" alt="Screenshot (1340)" src="https://github.com/user-attachments/assets/4cbdad68-8d86-4e42-be3e-27d52b435cee" />
+
 ## User story 9
 ### ORM
 ORM là viết tắt của Object-Relational Mapping, một kỹ thuật lập trình cho phép bạn tương tác với cơ sở dữ liệu bằng cách sử dụng các đối tượng (objects) và phương thức của ngôn ngữ lập trình, thay vì phải viết các câu lệnh SQL truyền thống.
