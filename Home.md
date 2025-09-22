@@ -121,3 +121,6 @@ PS E:\laravel-php\inventoryManagement> php artisan migrate
 php artisan db:seed
 
    INFO  Seeding database.
+
+## User Story 10
+### Authentication
