@@ -1,5 +1,6 @@
 Welcome to the laravel_php_webApp wiki!
-# Sprint_Meeting_4
+
+# Sprint_Meeting_4(15/9/2025)
 ## User story 7:
 ### Database model
 1. Khái niệm
@@ -122,11 +123,16 @@ php artisan db:seed
 
    INFO  Seeding database.
 
-# Sprint Meeting 5
+# Sprint Meeting 5(22/9/2025)
 ## User Story 10:
 ### Authentication
+Authentication (Xác thực) trong Laravel là quá trình xác minh danh tính của người dùng, thường thông qua việc kiểm tra tên người dùng/email và mật khẩu. Laravel cung cấp nhiều công cụ mạnh mẽ và dễ sử dụng để xây dựng hệ thống xác thực, từ các gói tự động đến các lớp bảo mật tùy chỉnh.
 
-# Sprint Meeting 6
+## User Story 11:
+### CRUD
+CRUD là từ viết tắt của Create, Read, Update, và Delete—bốn chức năng cơ bản và thiết yếu nhất trong mọi ứng dụng tương tác với cơ sở dữ liệu. Trong Laravel, các thao tác CRUD được thực hiện dễ dàng và hiệu quả thông qua Eloquent ORM (Object-Relational Mapping).
+
+# Sprint Meeting 6(29/9/2025)
 ## User Story 12:
 ### Connect Cloud Database
 1. Cloud Database
