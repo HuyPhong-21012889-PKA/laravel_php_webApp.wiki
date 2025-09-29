@@ -44,7 +44,7 @@ php artisan make:model Inventory
 ### Nhận xét
 <img width="649" height="803" alt="Screenshot (1339)" src="https://github.com/user-attachments/assets/defc93b5-e297-415f-81f7-96973cf8aaa7" />
 
-## User story 8
+## User story 8:
 ### Migration
 Migration trong Laravel là một hệ thống quản lý phiên bản cơ sở dữ liệu (database version control). Thay vì phải tự chỉnh sửa thủ công cấu trúc cơ sở dữ liệu trên từng máy tính của thành viên trong nhóm, migration cho phép bạn định nghĩa các thay đổi về cấu trúc cơ sở dữ liệu bằng code PHP. Điều này giúp đồng bộ hóa cấu trúc cơ sở dữ liệu trong quá trình phát triển dự án và triển khai (deployment).
 
@@ -68,7 +68,7 @@ php artisan make:migration create_inventory_table
 ### Nhận xét
 <img width="799" height="767" alt="Screenshot (1340)" src="https://github.com/user-attachments/assets/4cbdad68-8d86-4e42-be3e-27d52b435cee" />
 
-## User story 9
+## User story 9:
 ### ORM
 ORM là viết tắt của Object-Relational Mapping, một kỹ thuật lập trình cho phép bạn tương tác với cơ sở dữ liệu bằng cách sử dụng các đối tượng (objects) và phương thức của ngôn ngữ lập trình, thay vì phải viết các câu lệnh SQL truyền thống.
 
@@ -122,5 +122,36 @@ php artisan db:seed
 
    INFO  Seeding database.
 
-## User Story 10
+# Sprint Meeting 5
+## User Story 10:
 ### Authentication
+
+# Sprint Meeting 6
+## User Story 12:
+### Connect Cloud Database
+1. Cloud Database
+<html>
+<body>
+<!--StartFragment--><p>Cloud Database trong Laravel thực chất là việc <b>sử dụng các dịch vụ cơ sở dữ liệu được quản lý và lưu trữ trên nền tảng đám mây</b> (Cloud Providers) thay vì một máy chủ vật lý hoặc máy chủ ảo tự quản lý. Laravel không có một loại "Cloud Database" riêng biệt, mà nó <b>hỗ trợ kết nối và làm việc với bất kỳ cơ sở dữ liệu đám mây nào</b> tương thích.</p><p>Dưới đây là cách Laravel tương tác và sử dụng các dịch vụ cơ sở dữ liệu đám mây chính.</p><p></p><h2>1. Các Dịch Vụ Cơ Sở Dữ Liệu Đám Mây Phổ Biến</h2><p></p><p>Laravel có thể dễ dàng kết nối với các dịch vụ DB được quản lý (Managed Database Services) từ các nhà cung cấp lớn:</p><div class="horizontal-scroll-wrapper"><div class="table-block-component"><response-element class="" ng-version="0.0.0-PLACEHOLDER"><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!---->
+Nhà Cung Cấp Đám Mây | Dịch Vụ CSDL Phổ Biến | Loại Cơ Sở Dữ Liệu Tương Thích
+-- | -- | --
+Amazon Web Services (AWS) | Amazon RDS (Relational Database Service) | MySQL, PostgreSQL, MariaDB, Oracle, SQL Server
+Google Cloud Platform (GCP) | Cloud SQL | MySQL, PostgreSQL, SQL Server
+Microsoft Azure | Azure Database | MySQL, PostgreSQL, SQL Server
+DigitalOcean | Managed Databases | MySQL, PostgreSQL
+
+</div><div _ngcontent-ng-c3751357119="" hide-from-message-actions="" class="table-footer hide-from-message-actions ng-star-inserted"><button _ngcontent-ng-c3751357119="" mat-button="" class="mdc-button mat-mdc-button-base export-sheets-button-container mat-mdc-button mat-unthemed ng-star-inserted" mat-ripple-loader-uninitialized="" mat-ripple-loader-class-name="mat-mdc-button-ripple" jslog="184701;track:generic_click,impression;BardVeMetadataKey:[[&quot;r_f337465c2f1e132a&quot;,&quot;c_374d8a05bf4a458b&quot;,null,null,null,null,null,null,1,null,null,null,0]]"><span class="mat-mdc-button-persistent-ripple mdc-button__ripple"></span><span class="mdc-button__label"><span _ngcontent-ng-c3751357119="" class="export-sheets-button"><span _ngcontent-ng-c3751357119="" class="export-sheets-icon"><mat-icon _ngcontent-ng-c3751357119="" role="img" fonticon="drive_spreadsheet" class="mat-icon notranslate google-symbols mat-ligature-font mat-icon-no-color" aria-hidden="true" data-mat-icon-type="font" data-mat-icon-name="drive_spreadsheet"></mat-icon></span><span _ngcontent-ng-c3751357119="">Xuất sang Trang tính</span></span></span><span class="mat-focus-indicator"></span><span class="mat-mdc-button-touch-target"></span></button><!----><!----></div><!----></div><!----></table-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element></div></div><p></p><h2>2. Cách Laravel Kết Nối và Làm Việc</h2><p></p><p>Việc cấu hình Cloud Database trong Laravel rất đơn giản và chủ yếu nằm trong file cấu hình môi trường <b><code>.env</code></b>. Laravel <b>Eloquent ORM</b> và <b>Query Builder</b> được thiết kế để hoạt động độc lập với loại cơ sở dữ liệu, miễn là driver PHP tương ứng đã được cài đặt.</p><p></p><h3>Cấu hình trong <code>.env</code></h3><p></p><p>Bạn chỉ cần thay đổi các thông số kết nối từ cơ sở dữ liệu cục bộ sang thông tin của cơ sở dữ liệu đám mây:</p><response-element class="" ng-version="0.0.0-PLACEHOLDER"><!----><!----><!----><!----><code-block _nghost-ng-c3781268662="" class="ng-tns-c3781268662-44 ng-star-inserted" style=""><!----><!----><div _ngcontent-ng-c3781268662="" class="code-block ng-tns-c3781268662-44 ng-animate-disabled ng-trigger ng-trigger-codeBlockRevealAnimation" jslog="223238;track:impression,attention;BardVeMetadataKey:[[&quot;r_f337465c2f1e132a&quot;,&quot;c_374d8a05bf4a458b&quot;,null,&quot;rc_b42400a07165bfdd&quot;,null,null,&quot;vi&quot;,null,1,null,null,1,0]]" data-hveid="0" decode-data-ved="1" data-ved="0CAAQhtANahcKEwjn-L_f7vyPAxUAAAAAHQAAAAAQSA" style="display: block;"><!----><div _ngcontent-ng-c3781268662="" class="formatted-code-block-internal-container ng-tns-c3781268662-44"><div _ngcontent-ng-c3781268662="" class="animated-opacity ng-tns-c3781268662-44"><pre _ngcontent-ng-c3781268662="" class="ng-tns-c3781268662-44"><code _ngcontent-ng-c3781268662="" role="text" data-test-id="code-content" class="code-container formatted ng-tns-c3781268662-44 no-decoration-radius">DB_CONNECTION=mysql             # Hoặc pgsql, sqlsrv
+DB_HOST=my-cloud-db-endpoint.com  # Endpoint (URL) của DB trên Cloud
+DB_PORT=3306
+DB_DATABASE=mydatabase_cloud
+DB_USERNAME=cloud_user
+DB_PASSWORD=mySecurePassword
+</code></pre><!----></div></div></div><!----><!----></code-block><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></response-element><p></p><h3>Các Tính năng Tận dụng</h3><p></p><p>Khi sử dụng Cloud Database với Laravel, bạn tận dụng được các lợi ích sau:</p><ol start="1"><li><p><b>Tính sẵn sàng và Khả năng Mở rộng (Scalability):</b> Các dịch vụ đám mây cho phép bạn dễ dàng mở rộng tài nguyên (CPU, RAM) và không gian lưu trữ mà không cần downtime, điều này rất quan trọng cho các ứng dụng Laravel có lượng truy cập cao.</p></li><li><p><b>Quản lý Tự động:</b> Nhà cung cấp đám mây lo việc sao lưu (backup), vá lỗi bảo mật (patching), và bảo trì hệ thống, giúp lập trình viên tập trung vào logic ứng dụng.</p></li><li><p><b>Hiệu suất:</b> Các dịch vụ như Amazon Aurora (tương thích MySQL/PostgreSQL) được tối ưu hóa đặc biệt cho hiệu suất cao.</p></li></ol><!--EndFragment-->
+</body>
+</html>
+
+2. Kết nối project
+<img width="1141" height="305" alt="Screenshot (1370)" src="https://github.com/user-attachments/assets/802c1394-05aa-467f-ae88-a0c195f418c8" />
+<img width="945" height="227" alt="Screenshot (1371)" src="https://github.com/user-attachments/assets/76372da0-d0b7-4ee3-9214-d4d14ff8c51e" />
+<img width="1116" height="471" alt="Screenshot (1372)" src="https://github.com/user-attachments/assets/d323d166-7cda-4500-81b0-5b749e2883ae" />
+
