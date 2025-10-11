@@ -150,8 +150,13 @@ Cloud Database trong Laravel thực chất là việc sử dụng các dịch v�
 GET là phương thức HTTP được sử dụng để truy vấn và đọc dữ liệu từ một tài nguyên (resource) cụ thể trên máy chủ. Đặc điểm nổi bật nhất của GET là tính an toàn (Safe) và bất biến (Idempotent): nó không được phép thay đổi trạng thái của tài nguyên trên server, và gửi nhiều yêu cầu liên tiếp sẽ trả về cùng một kết quả. Dữ liệu bổ sung (như điều kiện lọc hoặc phân trang) được truyền qua chuỗi truy vấn (query string) trong URL, và kết quả trả về thường là dữ liệu JSON kèm theo mã trạng thái 200 OK.
 
 2. Code 
+php artisan make:controller TestAPIController --api
+<img width="1463" height="453" alt="Screenshot (1503)" src="https://github.com/user-attachments/assets/ca52bd91-9716-4cfe-8f2f-3b21ef296bd6" />
+<img width="1484" height="597" alt="Screenshot (1504)" src="https://github.com/user-attachments/assets/8f6f89d5-8ee8-4c5d-b889-3accbf46cae0" />
 
 3. Demo
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ec384c2c-c4ff-497f-935a-5bf352ecd082" />
+
 
 ## User Story 14:
 ### Restful API Request Post
