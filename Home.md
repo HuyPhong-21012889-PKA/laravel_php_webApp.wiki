@@ -155,8 +155,7 @@ php artisan make:controller TestAPIController --api
 <img width="1484" height="597" alt="Screenshot (1504)" src="https://github.com/user-attachments/assets/8f6f89d5-8ee8-4c5d-b889-3accbf46cae0" />
 
 3. Demo
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ec384c2c-c4ff-497f-935a-5bf352ecd082" />
-
+<img width="1865" height="158" alt="Screenshot (1502)" src="https://github.com/user-attachments/assets/5cb18b7c-d72a-4ebb-a308-4bc56dd716f5" />
 
 ## User Story 14:
 ### Restful API Request Post
