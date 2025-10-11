@@ -143,3 +143,23 @@ Cloud Database trong Laravel thực chất là việc sử dụng các dịch v�
 <img width="945" height="227" alt="Screenshot (1371)" src="https://github.com/user-attachments/assets/76372da0-d0b7-4ee3-9214-d4d14ff8c51e" />
 <img width="1116" height="471" alt="Screenshot (1372)" src="https://github.com/user-attachments/assets/d323d166-7cda-4500-81b0-5b749e2883ae" />
 
+# Sprint_Meeting_7 11/10/2025
+## User Story 13: 
+### Restful API Request get
+1. Miêu tả
+GET là phương thức HTTP được sử dụng để truy vấn và đọc dữ liệu từ một tài nguyên (resource) cụ thể trên máy chủ. Đặc điểm nổi bật nhất của GET là tính an toàn (Safe) và bất biến (Idempotent): nó không được phép thay đổi trạng thái của tài nguyên trên server, và gửi nhiều yêu cầu liên tiếp sẽ trả về cùng một kết quả. Dữ liệu bổ sung (như điều kiện lọc hoặc phân trang) được truyền qua chuỗi truy vấn (query string) trong URL, và kết quả trả về thường là dữ liệu JSON kèm theo mã trạng thái 200 OK.
+
+2. Code 
+
+3. Demo
+
+## User Story 14:
+### Restful API Request Post
+1. Miêu tả
+Phương thức POST được sử dụng để tạo mới một tài nguyên hoặc gửi dữ liệu để xử lý trên máy chủ. Đặc điểm quan trọng là nó không an toàn (thay đổi trạng thái server) và không bất biến (non-idempotent), nghĩa là mỗi yêu cầu POST lặp lại sẽ tạo ra một bản ghi mới. Dữ liệu cần tạo được truyền trong phần thân (request body) của yêu cầu, thường ở định dạng JSON. Sau khi thành công, server thường trả về mã trạng thái 201 Created và đường dẫn (Location header) tới tài nguyên vừa tạo.
+
+2. Code
+
+3. Demo
+
+
