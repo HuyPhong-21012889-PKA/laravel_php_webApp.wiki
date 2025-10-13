@@ -1,3 +1,5 @@
+
+***
 Welcome to the laravel_php_webApp wiki!
 
 # Sprint_Meeting_4 15/9/2025
@@ -169,5 +171,7 @@ Phương thức POST được sử dụng để tạo mới một tài nguyên h
 2. Code
 
 3. Demo
+
+<img width="1388" height="490" alt="Screenshot (1518)" src="https://github.com/user-attachments/assets/56dcba42-f8f0-4705-9378-047b032a4423" />
 
 
